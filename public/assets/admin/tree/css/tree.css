@@ -1,0 +1,110 @@
+.tree-user{
+        position: relative;
+        min-height: 115px;
+	}
+	.alert-info, .Legends {
+		background-color: #fff;
+	}
+	.alert-info-box
+	{
+		background-color: #0000FF;
+		width:35px;
+		border :1px;
+	}
+	.alert-warning, .Legends {
+		background-color: #fff;
+	}
+
+	.alert-warning-box
+	{
+		background-color: #ffe34c;
+		width:35px;
+		border :1px;
+	}
+	.alert-success-box
+	{
+		background-color: #41a941;
+		width:35px;
+		border :1px;
+	}
+	.alert-danger-box
+	{
+		background-color: #ff7300;
+		width:35px;
+		border :1px;
+	}
+	.alert-primary-box
+	{
+		background: black;
+		width:35px;
+		color : #FFF;
+		border :1px;
+	}
+	.alert-info .user-icon {
+		background: #0000FF;
+	    border-radius: 50%;
+	    width:   41px;
+	}
+	.alert-warning .user-icon {
+		background: #ffe34c;
+	    border-radius: 50%;
+	    width:   41px;
+	}
+	.alert-danger .user-icon {
+		background: #ff7300;
+	    border-radius: 50%;
+	    width:   41px;
+	}
+	.alert-success .user-icon {
+		background: #41a941;
+	    border-radius: 50%;
+	    width:   41px;
+	}
+	.alert-primary .user-icon {
+		background: black;
+	    border-radius: 50%;
+	    color: #fff;
+	    width:   41px;
+	}
+	.mypopup{
+	    display: none;
+		position: absolute;
+		top: 60px;
+		left: 50px;
+		width: 225px;
+		z-index: 999;
+		border-radius: 15px;
+	}
+	.tree-user:hover .mypopup, .admin_tree:hover .mypopup{
+		display: block !important;
+
+	}
+	.admin_tree{
+	    position: relative;
+        min-height: 115px;
+	}
+	.tree li a, .tree li a:hover, .tree-user .alert-danger, .tree-user .alert-success{
+	    border-color: transparent !important;
+	    background: transparent !important;
+	}
+	.add-icon{
+	    border-radius: 50%;
+        background: #ff7300;
+        font-size: 20px;
+        width: 41px;
+        height: 41px;
+        display: block;
+        padding: 7px 14px;
+	}
+	.alert-warning
+	{
+		color:#ffe34c;
+	}
+	.plan-info,.nodes-info,.invest-info
+	{
+	    background-color: #232525c4;
+	}
+	.fa-dollar
+	{
+		font-weight: bolder;
+	}
